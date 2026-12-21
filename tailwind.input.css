@@ -19,7 +19,7 @@
 
 @layer components {
   .section-label {
-    @apply text-xs uppercase tracking-widest text-gray-400 font-semibold sticky top-32;
+    @apply text-xs uppercase tracking-widest text-gray-500 font-semibold sticky top-32;
   }
   .nav-link {
     @apply hover:text-black transition-colors duration-200;
